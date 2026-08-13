@@ -9,7 +9,7 @@ Worked with cleaned sales data containing order, customer, product, pricing, dis
 
 Tools Used
 Power BI
-pyhon
+python
 pandas
 Excel/CSV
 
